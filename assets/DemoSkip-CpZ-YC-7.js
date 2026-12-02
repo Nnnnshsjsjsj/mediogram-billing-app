@@ -1,1 +1,0 @@
-import{t as e}from"./react-C7twV3lJ.js";import{A as t,M as n,j as r}from"./index-DJrJVjPZ.js";e();function i({className:e}){let{api:i}=n(),{t:a}=r();return t(),null}export{i as t};
